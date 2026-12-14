@@ -57,5 +57,8 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/DeepslateMC' },
       { icon: 'discord', link: 'https://deepslatemc.de/dc' }
     ]
+  },
+  sitemap: {
+    hostname: 'https://deepslatemc.de'
   }
 })
